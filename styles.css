@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: 'Kanit', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(to right, #f25320, #fba937);
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 18px;
+}
+
+.lazada {
+  color: #1877f2;
+  font-weight: bold;
+}
+
+.shopee {
+  color: #ee4d2d;
+  font-weight: bold;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-card h3 {
+  padding: 15px 15px 5px;
+  margin: 0;
+  font-size: 18px;
+}
+
+.platform-links {
+  padding: 0 15px 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.platform-links a {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #fff;
+  font-size: 14px;
+}
+
+.lazada-link {
+  background-color: #1877f2;
+}
+
+.shopee-link {
+  background-color: #ee4d2d;
+}
+
+footer {
+  background-color: #e0e0e0;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  font-size: 14px;
+}
